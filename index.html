@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevClub — Compilando seu futuro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Boot Loader -->
+  <div id="bootLoader" class="boot-loader">
+    <pre id="bootLoaderText" class="boot-loader-text"></pre>
+    <div class="boot-loader-bar"><span id="bootLoaderProgress"></span></div>
+  </div>
+
+  <!-- Barra de progresso -->
+  <div id="scrollProgress" class="scroll-progress"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">Dev<span>Club</span></div>
+      <nav id="siteNav" class="nav">
+        <a href="#hero" data-nav>Início</a>
+        <a href="#about" data-nav>Quem somos</a>
+        <a href="#courses" data-nav>Formações</a>
+        <a href="#mentors" data-nav>Tutores</a>
+        <a href="#companies" data-nav>Empresas</a>
+        <a href="#carousel" data-nav>Depoimentos</a>
+        <a href="#cta" data-nav>Inscreva-se</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle">🌙</button>
+        <button id="navToggle" class="nav-toggle" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div>
+      <h1>Compilando <span>seu futuro</span></h1>
+      <p class="hero-sub">Aprenda lógica, construa projetos reais e conquiste seu espaço no mercado de tecnologia.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary">Quero começar</button>
+        <button class="btn btn-ghost">Saiba mais</button>
+      </div>
+    </div>
+    <div class="terminal">
+      <div class="terminal-bar">
+        <button id="dotEasterEgg" class="dot dot-red"></button>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="terminal-title">devclub-os</span>
+      </div>
+      <pre id="terminalBody" class="terminal-body"></pre>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section id="stats" class="stats">
+    <div class="stats-inner">
+      <div><span class="stat-number" data-target="500" data-suffix="+"></span><div class="stat-label">Alunos</div></div>
+      <div><span class="stat-number" data-target="92" data-suffix="%"></span><div class="stat-label">Empregabilidade</div></div>
+      <div><span class="stat-number" data-target="120" data-suffix="+"></span><div class="stat-label">Projetos</div></div>
+      <div><span class="stat-number" data-target="30" data-suffix="+"></span><div class="stat-label">Mentores</div></div>
+    </div>
+  </section>
+
+  <!-- Quem somos -->
+  <section id="about" class="section about-grid reveal">
+    <div class="about-text">
+      <h2>Quem <span>somos</span></h2>
+      <p>O DevClub é uma comunidade de aprendizado disruptiva, que conecta alunos, mentores e empresas em um ecossistema de tecnologia.</p>
+    </div>
+    <div class="about-card">
+      <dl class="fetch-list">
+        <div><dt>Missão</dt><dd>Transformar carreiras com tecnologia</dd></div>
+        <div><dt>Visão</dt><dd>Ser referência em formação prática</dd></div>
+        <div><dt>Valores</dt><dd>Inovação, comunidade, impacto</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Formações -->
+   <h2 class="formacao">Formação <span>DevClub</span></h2>
+  <section id="courses" class="section cards reveal">
+    <div class="card">
+      <div class="card-icon">JS</div>
+      <h3>Formação Frontend</h3>
+      <p>HTML, CSS, JavaScript e React para criar interfaces modernas.</p>
+      <span class="card-tag">Iniciante</span>
+    </div>
+    <div class="card">
+      <div class="card-icon">API</div>
+      <h3>Formação Backend</h3>
+      <p>Node.js, bancos de dados e APIs para sistemas escaláveis.</p>
+      <span class="card-tag">Intermediário</span>
+    </div>
+    <div class="card">
+      <div class="card-icon">☁️</div>
+      <h3>Formação Full Stack</h3>
+      <p>Do frontend ao backend, pronto para o mercado.</p>
+      <span class="card-tag">Avançado</span>
+    </div>
+  </section>
+
+  <!-- Tutores -->
+   <h2 class="formacao">Tutores<span>DevClub</span></h2>
+  <section id="mentors" class="section mentors reveal">
+    <div class="mentor-card">
+      <div class="mentor-avatar grad-1">RM</div>
+      <h3>Rodolfo Mori</h3>
+      <div class="mentor-role">Fundador & Mentor</div>
+      <div class="tag-row"><span class="tag">JavaScript</span><span class="tag">Carreira</span></div>
+    </div>
+    <div class="mentor-card">
+      <div class="mentor-avatar grad-2">AM</div>
+      <h3>Ana Maria</h3>
+      <div class="mentor-role">Mentora Frontend</div>
+      <div class="tag-row"><span class="tag">React</span><span class="tag">UI/UX</span></div>
+    </div>
+    <div class="mentor-card">
+      <div class="mentor-avatar grad-3">JP</div>
+      <h3>João Pedro</h3>
+      <div class="mentor-role">Mentor Backend</div>
+      <div class="tag-row"><span class="tag">Node.js</span><span class="tag">APIs</span></div>
+    </div>
+  </section>
+
+  <!-- Empresas parceiras -->
+  <section id="companies" class="section companies reveal">
+    <h2>Empresas parceiras</h2>
+    <div class="marquee"><div id="marqueeTrack" class="marquee-track">
+      <span>Microsoft</span><span>Google</span><span>Amazon</span><span>Meta</span><span>Nubank</span>
+    </div></div>
+  </section>
+
+  <!-- CONTATO -->
+<section id="contact" class="section reveal">
+  <h2 class="section-title">Entre em contato</h2>
+  <p>Preencha o formulário abaixo e fale diretamente com nossa equipe.</p>
+  
+  <form class="contact-form" action="mailto:contato@seudominio.com" method="post" enctype="text/plain">
+    <div class="form-group">
+      <label for="name">Nome</label>
+      <input type="text" id="name" name="name" required />
+    </div>
+    <div class="form-group">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required />
+    </div>
+    <div class="form-group">
+      <label for="message">Mensagem</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Enviar</button>
+  </form>
+</section>
+
+
+<!-- DEPOIMENTOS -->
+ <h2 class="formacao">Depoimento do<span>Aluno</span></h2>
+<section id="carousel" class="section carousel reveal">
+  <div id="carouselTrack" class="carousel-track">
+    <div class="slide"><p>"Melhor curso que já fiz!"</p><cite>— Ana</cite></div>
+  <div id="carouselDots" class="carousel-dots"></div>
+</section>
+
+
+
+  <!-- CTA Final -->
+  <section id="cta" class="section cta-final reveal">
+    <h2>Pronto para compilar seu futuro?</h2>
+    <p>Inscreva-se agora e faça parte da comunidade DevClub.</p>
+    <button class="btn btn-primary">Quero me inscrever</button>
+  </section>
+
+  <!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>Djonata Borba Programador</h3>
+      <p>Compilando seu futuro com tecnologia e comunidade.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Redes sociais</h4>
+      <a href="https://www.instagram.com/djonata.programador?igsh=a3huNnFzYXV5aXpq" target="_blank">Instagram</a>
+      <a href="https://github.com/DjonataBorba" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/djonata-borba" target="_blank">LinkedIn</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="https://wa.me/48996732704" target="_blank">WhatsApp</a>
+      <a href="mailto:djonataborba96@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 Djonata Borba — Todos os direitos reservados
+  </div>
+</footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
